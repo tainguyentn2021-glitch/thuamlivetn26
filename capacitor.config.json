@@ -1,0 +1,14 @@
+{
+  "appId": "com.thuamlivetn.app",
+  "appName": "Thu Am Live TN",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  }
+}
